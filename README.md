@@ -15,5 +15,5 @@ A beautiful, responsive React application for managing a digital book library wi
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/book-library-frontend.git
+   git clone https://github.com/hi-mulugeta/book-library-frontend.git
    cd book-library-frontend
